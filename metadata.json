@@ -1,0 +1,5 @@
+{
+  "name": "Luxe Hotel & Resorts",
+  "description": "A premium hotel website featuring AI-powered room visualization and local exploration.",
+  "requestFramePermissions": ["geolocation"]
+}
