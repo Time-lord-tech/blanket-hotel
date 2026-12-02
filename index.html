@@ -2,36 +2,98 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/assets/blanket/logo.jpg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Blanket Hotel & Coffee Lab — Boutique Stay in Ilagan City</title>
-    <meta name="description" content="Blanket Hotel is a boutique hotel and world-class coffee lab in Ilagan City, Isabela. Minimalist rooms, precision brews, and a creative co-work space for the modern traveler." />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#1A1614" />
+
+    <title>Blanket Hotel &amp; Coffee Lab — Boutique Stay in Ilagan City</title>
+    <meta
+      name="description"
+      content="Blanket Hotel is a boutique hotel, specialty coffee lab, and creative co-working lounge in Ilagan City, Isabela. Minimalist rooms and precision brews."
+    />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://blanket-hotel.vercel.app" />
+    <link rel="canonical" href="https://blanket-hotel.vercel.app/" />
+
+    <!-- Hero Preload -->
+    <link rel="preload" as="image" href="/assets/hero.png" fetchpriority="high" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Blanket Hotel & Coffee Lab — Boutique Stay in Ilagan City" />
-    <meta property="og:description" content="A hybrid hotel and coffee lab in the heart of Ilagan City. We provide the bed, we provide the brew." />
-    <meta property="og:url" content="https://blanket-hotel.vercel.app" />
+    <meta property="og:title" content="Blanket Hotel &amp; Coffee Lab — Boutique Stay in Ilagan City" />
+    <meta
+      property="og:description"
+      content="A hybrid boutique hotel and specialty coffee lab in the heart of Ilagan City. We provide the bed, we provide the brew."
+    />
+    <meta property="og:url" content="https://blanket-hotel.vercel.app/" />
     <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://blanket-hotel.vercel.app/assets/hero.png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Blanket Hotel & Coffee Lab — Boutique Stay" />
-    <meta name="twitter:description" content="A hybrid hotel and coffee lab in the heart of Ilagan City." />
+    <meta name="twitter:title" content="Blanket Hotel &amp; Coffee Lab — Ilagan City" />
+    <meta
+      name="twitter:description"
+      content="Minimalist boutique rooms, precision pour-overs, and creative co-work space in Ilagan City, Isabela."
+    />
+    <meta name="twitter:image" content="https://blanket-hotel.vercel.app/assets/hero.png" />
 
     <!-- Geo -->
     <meta name="geo.region" content="PH-02" />
     <meta name="geo.placename" content="Ilagan City, Isabela" />
+    <meta name="geo.position" content="17.1438;121.8931" />
+    <meta name="ICBM" content="17.1438, 121.8931" />
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Schema.org Hotel + CafeOrCoffeeShop -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Hotel",
+            "name": "Blanket Hotel & Coffee Lab",
+            "url": "https://blanket-hotel.vercel.app/",
+            "image": "https://blanket-hotel.vercel.app/assets/hero.png",
+            "description": "Boutique hotel, specialty coffee lab, and creative co-work lounge in Ilagan City, Isabela.",
+            "priceRange": "₱₱",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Ilagan City",
+              "addressRegion": "Isabela",
+              "addressCountry": "PH"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 17.1438,
+              "longitude": 121.8931
+            }
+          },
+          {
+            "@type": "CafeOrCoffeeShop",
+            "name": "Blanket Coffee Lab",
+            "url": "https://blanket-hotel.vercel.app/#coffee",
+            "servesCuisine": ["Specialty Coffee", "Pour-Over", "Artisan Pastries"],
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Ilagan City",
+              "addressRegion": "Isabela",
+              "addressCountry": "PH"
+            }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
-
