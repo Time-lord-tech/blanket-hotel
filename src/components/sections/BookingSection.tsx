@@ -34,14 +34,11 @@ export default function BookingSection({
     <section id="book" className="py-20 sm:py-28 bg-[#ECE6DC]">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="rounded-3xl bg-white border border-[#2C2623]/12 shadow-xl p-6 sm:p-10 md:p-12">
-          <div className="text-center max-w-xl mx-auto mb-10">
-            <p className="text-xs uppercase tracking-[0.24em] text-[#A84A1E] font-bold mb-2">
-              Reservations &amp; Passes
-            </p>
+          <div className="max-w-xl mb-10">
             <h2 className="font-display text-3xl sm:text-5xl text-[#2C2623]">
-              Reserve Your Bed or Brew Table
+              Reserve your bed or brew table
             </h2>
-            <p className="text-sm sm:text-base text-[#2C2623]/72 mt-3">
+            <p className="text-base text-[#2C2623]/75 mt-3">
               Book an overnight minimalist suite or a full-day Coffee Lab co-work pass directly with our Ilagan front desk.
             </p>
           </div>
@@ -54,9 +51,9 @@ export default function BookingSection({
             >
               <CheckCircle2 className="w-11 h-11 text-[#D96A36] mx-auto" />
               <h3 className="font-display text-2xl sm:text-3xl text-white">
-                Request Logged, {name}.
+                Request logged, {name}.
               </h3>
-              <p className="text-sm sm:text-base text-white/80 max-w-md mx-auto">
+              <p className="text-base text-white/80 max-w-md mx-auto">
                 Our Ilagan City concierge has recorded your request for{' '}
                 <strong className="text-white">{selectedOption}</strong> on{' '}
                 <strong className="text-[#F4C4A8]">{date}</strong> ({guests}{' '}
@@ -69,17 +66,17 @@ export default function BookingSection({
                   setConfirmed(false);
                   setNotes('');
                 }}
-                className="min-h-[44px] px-6 rounded-full bg-[#D96A36] text-[#1A1614] text-xs font-bold uppercase tracking-[0.16em] hover:bg-[#e57c4a] cursor-pointer"
+                className="min-h-[44px] px-6 rounded-full bg-[#D96A36] text-[#1A1614] text-sm font-bold hover:bg-[#e57c4a] cursor-pointer"
               >
-                New Reservation Request
+                New reservation request
               </button>
             </div>
           ) : (
             <form onSubmit={handleSubmit} noValidate className="space-y-5">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label htmlFor="bh-name" className="block text-xs uppercase tracking-[0.16em] text-[#2C2623]/75 font-bold mb-1.5">
-                    Full Name
+                  <label htmlFor="bh-name" className="block text-sm text-[#2C2623]/80 font-medium mb-1.5">
+                    Full name
                   </label>
                   <input
                     id="bh-name"
@@ -94,8 +91,8 @@ export default function BookingSection({
                   />
                 </div>
                 <div>
-                  <label htmlFor="bh-email" className="block text-xs uppercase tracking-[0.16em] text-[#2C2623]/75 font-bold mb-1.5">
-                    Email Address
+                  <label htmlFor="bh-email" className="block text-sm text-[#2C2623]/80 font-medium mb-1.5">
+                    Email address
                   </label>
                   <input
                     id="bh-email"
@@ -116,8 +113,8 @@ export default function BookingSection({
 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div>
-                  <label htmlFor="bh-option" className="block text-xs uppercase tracking-[0.16em] text-[#2C2623]/75 font-bold mb-1.5">
-                    Stay or Pass
+                  <label htmlFor="bh-option" className="block text-sm text-[#2C2623]/80 font-medium mb-1.5">
+                    Stay or pass
                   </label>
                   <select
                     id="bh-option"
@@ -137,8 +134,8 @@ export default function BookingSection({
                 </div>
 
                 <div>
-                  <label htmlFor="bh-date" className="block text-xs uppercase tracking-[0.16em] text-[#2C2623]/75 font-bold mb-1.5">
-                    Preferred Date
+                  <label htmlFor="bh-date" className="block text-sm text-[#2C2623]/80 font-medium mb-1.5">
+                    Preferred date
                   </label>
                   <input
                     id="bh-date"
@@ -151,7 +148,7 @@ export default function BookingSection({
                 </div>
 
                 <div>
-                  <label htmlFor="bh-guests" className="block text-xs uppercase tracking-[0.16em] text-[#2C2623]/75 font-bold mb-1.5">
+                  <label htmlFor="bh-guests" className="block text-sm text-[#2C2623]/80 font-medium mb-1.5">
                     Guests
                   </label>
                   <select
@@ -160,17 +157,17 @@ export default function BookingSection({
                     onChange={(e) => setGuests(e.target.value)}
                     className="bh-select"
                   >
-                    <option value="1">1 Guest</option>
-                    <option value="2">2 Guests</option>
-                    <option value="3">3 Guests</option>
-                    <option value="4">4 Guests</option>
+                    <option value="1">1 guest</option>
+                    <option value="2">2 guests</option>
+                    <option value="3">3 guests</option>
+                    <option value="4">4 guests</option>
                   </select>
                 </div>
               </div>
 
               <div>
-                <label htmlFor="bh-notes" className="block text-xs uppercase tracking-[0.16em] text-[#2C2623]/75 font-bold mb-1.5">
-                  Notes or Coffee Preferences (Optional)
+                <label htmlFor="bh-notes" className="block text-sm text-[#2C2623]/80 font-medium mb-1.5">
+                  Notes or coffee preferences (optional)
                 </label>
                 <textarea
                   id="bh-notes"
@@ -183,10 +180,10 @@ export default function BookingSection({
 
               <button
                 type="submit"
-                className="w-full min-h-[52px] rounded-full bg-[#1A1614] text-[#FAF8F5] text-xs sm:text-sm font-bold uppercase tracking-[0.18em] hover:bg-[#A84A1E] transition-colors inline-flex items-center justify-center gap-2 cursor-pointer"
+                className="w-full min-h-[52px] rounded-full bg-[#1A1614] text-[#FAF8F5] text-base font-semibold hover:bg-[#A84A1E] transition-colors inline-flex items-center justify-center gap-2 cursor-pointer"
               >
                 <CalendarCheck className="w-4 h-4 text-[#D96A36]" />
-                <span>Send Reservation Request</span>
+                <span>Send reservation request</span>
               </button>
             </form>
           )}

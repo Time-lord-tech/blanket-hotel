@@ -6,14 +6,11 @@ export default function CoffeeLabSection() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
           <div>
-            <p className="text-xs uppercase tracking-[0.24em] text-[#E88B5D] font-bold mb-2">
-              The Coffee Lab
-            </p>
             <h2 className="font-display text-4xl sm:text-5xl text-white">
               Precision brews, roasted slow.
             </h2>
           </div>
-          <p className="text-sm sm:text-base text-white/70 max-w-md">
+          <p className="text-base text-white/75 max-w-md">
             Dialed in daily by our Ilagan baristas using single-origin beans, oat emulsions, and slow-steeped cold extraction.
           </p>
         </div>
@@ -38,12 +35,10 @@ export default function CoffeeLabSection() {
                 <div>
                   <div className="flex items-baseline justify-between gap-2 mb-1">
                     <h3 className="font-display text-2xl text-white">{brew.title}</h3>
-                    <span className="font-semibold text-[#E88B5D] shrink-0">{brew.price}</span>
+                    <span className="font-semibold text-[#E88B5D] tabular-nums shrink-0">{brew.price}</span>
                   </div>
-                  <p className="text-[11px] uppercase tracking-[0.18em] text-white/55 mb-3">
-                    {brew.notes}
-                  </p>
-                  <p className="text-sm text-white/80 leading-relaxed">{brew.desc}</p>
+                  <p className="text-sm text-white/60 mb-3">{brew.notes}</p>
+                  <p className="text-base text-white/80 leading-relaxed">{brew.desc}</p>
                 </div>
               </div>
             </article>
